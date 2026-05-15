@@ -1,206 +1,588 @@
 # LINHA CERTA
 
-## PROJETO DE SOFTWARE
+# DOCUMENTAÇÃO TÉCNICA DO PROJETO
 
 ## Stakeholders
 
-| NOME                            | CARGO                         | E-MAIL                                                                              |
-| ------------------------------- | ----------------------------- | ----------------------------------------------------------------------------------- |
-| Thalita Cristina Chave Peronico | Desenvolvedora Front-end      | [t.peronico@estudante.ifro.edu.br](mailto:t.peronico@estudante.ifro.edu.br)         |
-| Ana Clara Massary Funari        | Desenvolvedora Front-end      | [ana.massary@estudante.ifro.edu.br](mailto:ana.massary@estudante.ifro.edu.br)       |
-| Ana Claudia Santos Moura        | Desenvolvedora Banco de Dados | [ana.moura@estudante.ifro.edu.br](mailto:ana.moura@estudante.ifro.edu.br)           |
-| Leticia Silva Almeida           | Desenvolvedora Back-end       | [leticia.silva1@estudante.ifro.edu.br](mailto:leticia.silva1@estudante.ifro.edu.br) |
-| Isabelly Lopes Bispo            | Desenvolvedora Back-end       | [lopes.i@estudante.ifro.edu.br](mailto:lopes.i@estudante.ifro.edu.br)               |
+| NOME | CARGO | RESPONSABILIDADE |
+|---|---|---|
+| Roberto Guimarães | Gerente do Projeto | Gerenciamento geral do projeto |
+| Thalita Cristina Chave Peronico | Desenvolvedora Front-end | Desenvolvimento da interface do sistema |
+| Ana Clara Massary Funari | Desenvolvedora Front-end | Desenvolvimento da interface e experiência do usuário |
+| Ana Claudia Santos Moura | Desenvolvedora Banco de Dados | Modelagem e estruturação do banco de dados |
+| Leticia Silva Almeida | Desenvolvedora Back-end | Desenvolvimento da API, regras de negócio e integrações |
+| Isabelly Lopes Bispo | Desenvolvedora Back-end | Desenvolvimento da API e autenticação |
 
 ---
 
-# Sumário
+# SUMÁRIO
 
-* RESUMO DO PROJETO
-* INTRODUÇÃO
-* PROPÓSITO DESTE DOCUMENTO
-* DESCRIÇÃO GERAL
-* USUÁRIOS DO SISTEMA
-* ABRANGÊNCIA E SISTEMAS SIMILARES
-* SUPOSIÇÕES E DEPENDÊNCIAS
-* METODOLOGIA ADOTADA NO DESENVOLVIMENTO
-* REQUISITOS DO SOFTWARE
-* REQUISITOS FUNCIONAIS
-* REQUISITOS NÃO FUNCIONAIS
-* PROTOTIPAGEM
-* DIAGRAMA DE CASOS DE USO
-* DIAGRAMA DE CLASSES
-* REFERÊNCIAS
-
----
-
-# RESUMO DO PROJETO
-
-| ITEM                       | DESCRIÇÃO                                                                                                                                                                                                                                |
-| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| NOME DO PROJETO            | Linha Certa                                                                                                                                                                                                                              |
-| GERENTE DO PROJETO         | Roberto Guimarães                                                                                                                                                                                                                        |
-| PRINCIPAL OBJETIVO         | Auxiliar estudantes e usuários do transporte público através de um aplicativo inteligente de rotas, horários e localização de ônibus.                                                                                                    |
-| BENEFÍCIOS ESPERADOS       | * Melhor acessibilidade ao transporte público;<br>* Redução de atrasos escolares;<br>* Facilidade na localização de linhas e pontos;<br>* Melhor organização das rotas urbanas;<br>* Atualização colaborativa das informações de ônibus. |
-| INÍCIO E TÉRMINO PREVISTOS | 14/05/2026 - 10/12/2026                                                                                                                                                                                                                  |
-
-[ INÍCIO ]
-
----
-
-# INTRODUÇÃO
-
-## PROPÓSITO DESTE DOCUMENTO
-
-Este documento destina-se aos clientes, engenheiros, gerentes e demais stakeholders deste projeto. O propósito deste documento é apresentar a descrição dos serviços e funções que o sistema Linha Certa deve prover, bem como as suas restrições de operação e propriedades gerais, a fim de ilustrar uma descrição detalhada do sistema para auxílio durante as etapas de análise, projeto e testes.
-
-O documento especifica todos os requisitos funcionais e não funcionais do sistema e contém a prototipagem, além de diagramas UML que serão construídos levando-se em conta as funcionalidades identificadas durante a fase de concepção do sistema.
-
-[ INÍCIO ]
+1. RESUMO DO PROJETO
+2. INTRODUÇÃO
+3. PROPÓSITO DO DOCUMENTO
+4. DESCRIÇÃO GERAL
+5. OBJETIVOS DO SISTEMA
+6. JUSTIFICATIVA
+7. USUÁRIOS DO SISTEMA
+8. ABRANGÊNCIA E SISTEMAS SIMILARES
+9. SUPOSIÇÕES E DEPENDÊNCIAS
+10. METODOLOGIA DE DESENVOLVIMENTO
+11. LEVANTAMENTO DE REQUISITOS
+12. REQUISITOS FUNCIONAIS
+13. REQUISITOS NÃO FUNCIONAIS
+14. REGRAS DE NEGÓCIO
+15. MODELAGEM DO SISTEMA
+16. MODELAGEM CONCEITUAL
+17. MODELAGEM LÓGICA
+18. ARQUITETURA DO SISTEMA
+19. ESTRUTURAMENTO EM CAMADAS
+20. TECNOLOGIAS UTILIZADAS
+21. PROTOTIPAGEM
+22. DIAGRAMA DE CASOS DE USO
+23. DIAGRAMA DE CLASSES
+24. MVP DO SISTEMA
+25. WEB SCRAPING E AUTOMAÇÃO
+26. BACKUP E VERSIONAMENTO
+27. TESTES DO SISTEMA
+28. DEPLOY E HOSPEDAGEM
+29. MONITORAMENTO E MANUTENÇÃO
+30. CONSIDERAÇÕES FINAIS
+31. REFERÊNCIAS
 
 ---
 
-# DESCRIÇÃO GERAL
+# 1. RESUMO DO PROJETO
 
-## Usuários do Sistema
-
-| USUÁRIO        | DESCRIÇÃO                                                                                                                                                |
-| -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Usuário Padrão | Realizam tarefas básicas como login, consulta de rotas, visualização de horários e busca por pontos de ônibus próximos.                                  |
-| Administrador  | Responsáveis pelo gerenciamento das informações do sistema, cadastro de linhas, horários e validação das atualizações realizadas pelos usuários.         |
-| Estudante      | Responsáveis pela utilização das funcionalidades do aplicativo para localizar ônibus, consultar horários, visualizar trajetos e salvar locais favoritos. |
-| Colaborador    | Responsáveis por auxiliar na atualização colaborativa de horários, linhas e informações do transporte público.                                           |
-
-[ INÍCIO ]
-
----
-
-# Abrangência e Sistemas Similares
-
-O Linha Certa possui características semelhantes a aplicativos de mobilidade urbana, porém com foco voltado à realidade estudantil e ao transporte público local.
-
-O sistema busca oferecer uma experiência mais simples, intuitiva e acessível para estudantes que utilizam ônibus diariamente, principalmente em cidades menores onde aplicativos tradicionais possuem dados limitados.
-
-Entre os diferenciais do sistema estão:
-
-* Interface simplificada;
-* Foco em estudantes;
-* Atualização colaborativa de horários;
-* Localização de pontos próximos;
-* Priorização de locais acadêmicos;
-* Melhor visualização de rotas e trajetos.
+| ITEM | DESCRIÇÃO |
+|---|---|
+| NOME DO PROJETO | Linha Certa |
+| OBJETIVO PRINCIPAL | Desenvolver uma plataforma inteligente de transporte público para consulta de rotas, horários, linhas e pontos de ônibus urbanos. |
+| TIPO DE SISTEMA | Sistema Web Responsivo |
+| PÚBLICO-ALVO | Estudantes, usuários do transporte público e administradores urbanos |
+| PRINCIPAIS FUNCIONALIDADES | Consulta de horários, rotas, localização de pontos, atualização automática e painel administrativo |
+| TECNOLOGIAS PRINCIPAIS | React, Next.js, Node.js, PostgreSQL e Python |
+| DATA PREVISTA DE INÍCIO | 14/05/2026 |
+| DATA PREVISTA DE CONCLUSÃO | 10/12/2026 |
 
 ---
 
-# Suposições e Dependências
+# 2. INTRODUÇÃO
 
-* O sistema dependerá de acesso à internet para atualização das informações;
-* O aplicativo utilizará geolocalização do dispositivo móvel;
-* Algumas informações serão atualizadas pelos próprios usuários;
-* O sistema poderá utilizar APIs de mapas e localização;
-* Os usuários deverão permitir acesso à localização do aparelho.
+O projeto Linha Certa foi idealizado com o objetivo de auxiliar usuários do transporte público urbano, especialmente estudantes, oferecendo uma plataforma moderna, intuitiva e acessível para consulta de horários, rotas, linhas e localização de ônibus.
 
-[ INÍCIO ]
+O sistema busca solucionar problemas encontrados em sistemas terceirizados atuais, como informações desatualizadas, baixa usabilidade e ausência de mecanismos automatizados de atualização.
 
 ---
 
-# Metodologia Adotada no Desenvolvimento
+# 3. PROPÓSITO DO DOCUMENTO
 
-O projeto será desenvolvido utilizando metodologia ágil, visando entregas rápidas e validação contínua do MVP (Minimum Viable Product).
+Este documento possui como finalidade apresentar toda a especificação técnica do projeto Linha Certa, incluindo levantamento de requisitos, arquitetura do sistema, modelagem de banco de dados, prototipagem, definição das tecnologias utilizadas e metodologias adotadas durante o desenvolvimento.
 
-As etapas previstas incluem:
-
-* Levantamento de requisitos;
-* Desenvolvimento da prototipagem;
-* Estruturação do banco de dados;
-* Desenvolvimento do sistema Front-end e Back-end;
-* Implementação das funcionalidades principais;
-* Testes de usabilidade;
-* Correções e melhorias contínuas.
-
-[ INÍCIO ]
+O documento servirá como referência para as etapas de análise, desenvolvimento, testes, implantação e manutenção do sistema.
 
 ---
 
-# Requisitos do Software
+# 4. DESCRIÇÃO GERAL
 
-A especificação dos requisitos deste documento deve seguir as recomendações da norma IEEE Std-830-1998, levando em conta as recomendações do documento de características dos requisitos.
+O sistema Linha Certa será uma aplicação web responsiva desenvolvida para fornecer informações atualizadas sobre o transporte público urbano.
 
----
+O sistema contará com:
 
-# Requisitos Funcionais
-
-A tabela a seguir contém a relação dos Requisitos Funcionais elicitados, com as colunas: identificador, nome e descrição.
-
-| IDENTIFICADOR | NOME                         | DESCRIÇÃO                                                                                                                                          |
-| ------------- | ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| RF-001        | Cadastrar Usuário            | Este requisito envolve a criação de um sistema que permita aos usuários realizarem cadastro no aplicativo através de informações pessoais básicas. |
-| RF-002        | Realizar Login               | Este requisito diz respeito à autenticação dos usuários cadastrados no sistema.                                                                    |
-| RF-003        | Consultar Rotas              | Este requisito envolve a apresentação das melhores rotas disponíveis entre origem e destino.                                                       |
-| RF-004        | Visualizar Horários          | Este requisito permite que os usuários visualizem horários aproximados das linhas de ônibus.                                                       |
-| RF-005        | Localizar Pontos Próximos    | Este requisito envolve a identificação de pontos de ônibus próximos à localização do usuário.                                                      |
-| RF-006        | Exibir Caminho até o Destino | Este requisito permite visualizar o trajeto até o destino desejado.                                                                                |
-| RF-007        | Salvar Locais Favoritos      | Este requisito permite salvar locais frequentemente utilizados, como IFRO, terminal e residência.                                                  |
-| RF-008        | Atualizar Horários           | Este requisito envolve a colaboração dos usuários para informar horários reais dos ônibus.                                                         |
-| RF-009        | Gerenciar Linhas             | Este requisito permite que administradores realizem cadastro, edição e exclusão de linhas de ônibus.                                               |
-| RF-010        | Gerenciar Pontos de Ônibus   | Este requisito permite cadastrar e atualizar pontos de ônibus no sistema.                                                                          |
-| RF-011        | Exibir Mapa Interativo       | Este requisito envolve a visualização das rotas e pontos através de mapas interativos.                                                             |
-| RF-012        | Enviar Notificações          | Este requisito permite o envio de notificações sobre atrasos, alterações e avisos importantes.                                                     |
-| RF-013        | Compartilhar Informações     | Este requisito permite compartilhar informações de linhas e horários entre usuários.                                                               |
-| RF-014        | Validar Atualizações         | Este requisito permite que administradores validem informações enviadas pelos usuários.                                                            |
-| RF-015        | Registrar Histórico          | Este requisito envolve o armazenamento do histórico de pesquisas e rotas realizadas pelo usuário.                                                  |
+- Consulta de linhas;
+- Consulta de horários;
+- Visualização de itinerários;
+- Localização de pontos próximos;
+- Painel administrativo;
+- Sistema de atualização automática;
+- Sistema de backup;
+- Monitoramento de alterações;
+- Integração com mapas;
+- Armazenamento histórico das alterações.
 
 ---
 
-# Requisitos Não Funcionais
+# 5. OBJETIVOS DO SISTEMA
 
-A tabela a seguir contém a relação dos Requisitos Não Funcionais identificados, contendo identificador, nome e descrição.
+## Objetivo Geral
 
-| IDENTIFICADOR | NOME            | DESCRIÇÃO                                                                                                         |
-| ------------- | --------------- | ----------------------------------------------------------------------------------------------------------------- |
-| RNF-001       | Usabilidade     | O sistema deve possuir interface simples, intuitiva e acessível para estudantes e usuários do transporte público. |
-| RNF-002       | Desempenho      | O sistema deve apresentar tempo de resposta inferior a 5 segundos para consultas de rotas.                        |
-| RNF-003       | Compatibilidade | O aplicativo deve funcionar em dispositivos Android e Web.                                                        |
-| RNF-004       | Segurança       | Os dados dos usuários devem ser protegidos através de autenticação segura.                                        |
-| RNF-005       | Disponibilidade | O sistema deve possuir disponibilidade mínima de 95%.                                                             |
-| RNF-006       | Escalabilidade  | O sistema deve suportar crescimento gradual do número de usuários.                                                |
+Desenvolver um sistema inteligente e automatizado de gerenciamento e consulta de informações do transporte público urbano.
 
-[ INÍCIO ]
+## Objetivos Específicos
 
----
-
-# Prototipagem
-
-Protótipo criado no FIGMA pelos estudantes responsáveis pelo projeto.
-
-Imagem do Protótipo
-
-[ INÍCIO ]
+- Melhorar a acessibilidade às informações de transporte;
+- Reduzir inconsistências nos horários;
+- Automatizar atualizações do sistema;
+- Centralizar informações do transporte público;
+- Oferecer maior usabilidade e acessibilidade;
+- Garantir backup e histórico das informações;
+- Disponibilizar painel administrativo para gerenciamento.
 
 ---
 
-# Diagrama de Casos de Uso
+# 6. JUSTIFICATIVA
 
-Diagrama de Casos de Uso
+Atualmente, muitos sistemas de transporte público apresentam problemas relacionados à desatualização das informações, interfaces pouco intuitivas e dificuldade de acesso por parte dos usuários.
 
-[ INÍCIO ]
-
----
-
-# Diagrama de Classes
-
-Diagrama de Classes
-
-[ INÍCIO ]
+O projeto Linha Certa surge como uma alternativa tecnológica moderna, utilizando automação, integração de dados e arquitetura escalável para melhorar a experiência dos usuários do transporte público.
 
 ---
 
-# REFERÊNCIAS
+# 7. USUÁRIOS DO SISTEMA
 
-Esta subseção apresenta as referências aos documentos utilizados no auxílio à construção deste documento.
+| USUÁRIO | DESCRIÇÃO |
+|---|---|
+| Usuário Padrão | Consulta linhas, horários e itinerários |
+| Estudante | Utiliza o sistema para planejamento diário de transporte |
+| Administrador | Gerencia linhas, horários e valida informações |
+| Colaborador | Auxilia na atualização colaborativa dos dados |
 
-* UML
-* Práticas para Especificação de Requisitos IEEE-830
-* Conceitos de Mobilidade Urbana
-* Desenvolvimento Mobile
-* Sistemas de Geolocalização e Mapas
+---
+
+# 8. ABRANGÊNCIA E SISTEMAS SIMILARES
+
+O sistema possui características semelhantes a plataformas de mobilidade urbana, porém com foco específico no transporte público local e estudantil.
+
+Diferenciais:
+
+- Interface simplificada;
+- Atualização automatizada;
+- Sistema colaborativo;
+- Melhor visualização de rotas;
+- Histórico de alterações;
+- Backup automatizado;
+- Maior acessibilidade.
+
+---
+
+# 9. SUPOSIÇÕES E DEPENDÊNCIAS
+
+- O sistema dependerá de conexão com a internet;
+- O sistema utilizará APIs de mapas;
+- Os usuários deverão permitir geolocalização;
+- O sistema dependerá da disponibilidade do site da empresa terceirizada;
+- Algumas funcionalidades dependerão de APIs externas.
+
+---
+
+# 10. METODOLOGIA DE DESENVOLVIMENTO
+
+O projeto será desenvolvido utilizando metodologia ágil.
+
+## Metodologia Adotada
+
+- Scrum;
+- Desenvolvimento incremental;
+- Entregas contínuas;
+- Versionamento utilizando Git;
+- Controle de tarefas por Sprint.
+
+## Etapas do Desenvolvimento
+
+1. Levantamento de requisitos;
+2. Prototipagem;
+3. Modelagem do banco de dados;
+4. Desenvolvimento do Front-end;
+5. Desenvolvimento do Back-end;
+6. Implementação do sistema de scraping;
+7. Testes;
+8. Deploy;
+9. Monitoramento.
+
+---
+
+# 11. LEVANTAMENTO DE REQUISITOS
+
+O levantamento de requisitos foi realizado visando identificar as funcionalidades essenciais do sistema e suas restrições técnicas.
+
+Os requisitos foram classificados em:
+
+- Requisitos Funcionais;
+- Requisitos Não Funcionais;
+- Regras de Negócio;
+- Requisitos Técnicos.
+
+---
+
+# 12. REQUISITOS FUNCIONAIS
+
+| ID | REQUISITO | DESCRIÇÃO |
+|---|---|---|
+| RF-001 | Cadastro de Usuário | Permitir cadastro de novos usuários |
+| RF-002 | Login | Permitir autenticação no sistema |
+| RF-003 | Consulta de Linhas | Exibir linhas disponíveis |
+| RF-004 | Consulta de Horários | Exibir horários atualizados |
+| RF-005 | Visualização de Rotas | Mostrar itinerários completos |
+| RF-006 | Localização de Pontos | Mostrar pontos próximos |
+| RF-007 | Favoritos | Permitir salvar locais favoritos |
+| RF-008 | Atualização Automática | Atualizar dados automaticamente |
+| RF-009 | Painel Administrativo | Gerenciar informações do sistema |
+| RF-010 | Gerenciamento de Linhas | Cadastro e edição de linhas |
+| RF-011 | Gerenciamento de Horários | Cadastro e edição de horários |
+| RF-012 | Backup Automático | Gerar backups periódicos |
+| RF-013 | Histórico de Alterações | Registrar alterações realizadas |
+| RF-014 | Sistema de Logs | Armazenar logs do sistema |
+| RF-015 | Notificações | Informar alterações importantes |
+
+---
+
+# 13. REQUISITOS NÃO FUNCIONAIS
+
+| ID | REQUISITO | DESCRIÇÃO |
+|---|---|---|
+| RNF-001 | Usabilidade | Interface simples e intuitiva |
+| RNF-002 | Performance | Resposta inferior a 5 segundos |
+| RNF-003 | Compatibilidade | Compatível com Web e Mobile |
+| RNF-004 | Segurança | Dados protegidos por autenticação |
+| RNF-005 | Disponibilidade | Disponibilidade mínima de 95% |
+| RNF-006 | Escalabilidade | Suportar crescimento gradual |
+| RNF-007 | Responsividade | Adaptável a múltiplos dispositivos |
+| RNF-008 | Manutenibilidade | Estrutura organizada para manutenção |
+| RNF-009 | Confiabilidade | Garantia de integridade dos dados |
+
+---
+
+# 14. REGRAS DE NEGÓCIO
+
+| ID | REGRA |
+|---|---|
+| RN-001 | Apenas administradores poderão alterar linhas e horários oficialmente |
+| RN-002 | Atualizações automáticas devem ser registradas em logs |
+| RN-003 | O sistema deverá manter histórico de alterações |
+| RN-004 | Backups deverão ser realizados automaticamente |
+| RN-005 | Usuários comuns não poderão excluir informações oficiais |
+
+---
+
+# 15. MODELAGEM DO SISTEMA
+
+A modelagem do sistema será baseada em arquitetura web moderna utilizando separação em camadas.
+
+O sistema será dividido em:
+
+- Front-end;
+- Back-end;
+- Banco de dados;
+- Serviço de automação;
+- Serviços de integração.
+
+---
+
+# 16. MODELAGEM CONCEITUAL
+
+## Principais Entidades
+
+- Usuário;
+- Linha;
+- Horário;
+- Itinerário;
+- Ponto de Ônibus;
+- Backup;
+- Log;
+- Notificação.
+
+---
+
+# 17. MODELAGEM LÓGICA
+
+## Tabela Usuário
+
+| CAMPO | TIPO |
+|---|---|
+| id | integer |
+| nome | varchar |
+| email | varchar |
+| senha | varchar |
+| tipo_usuario | varchar |
+
+## Tabela Linha
+
+| CAMPO | TIPO |
+|---|---|
+| id | integer |
+| nome | varchar |
+| numero | varchar |
+| descricao | text |
+
+## Tabela Horário
+
+| CAMPO | TIPO |
+|---|---|
+| id | integer |
+| linha_id | integer |
+| horario | time |
+| dia_semana | varchar |
+
+## Tabela Logs
+
+| CAMPO | TIPO |
+|---|---|
+| id | integer |
+| evento | varchar |
+| data_evento | timestamp |
+| usuario_id | integer |
+
+---
+
+# 18. ARQUITETURA DO SISTEMA
+
+## Arquitetura Geral
+
+```text
+Frontend
+↓
+API REST
+↓
+Camada de Serviços
+↓
+Banco de Dados
+↓
+Serviço de Scraping
+```
+
+## Arquitetura Utilizada
+
+- Arquitetura em Camadas;
+- Arquitetura Cliente-Servidor;
+- API REST;
+- Estrutura Modular.
+
+---
+
+# 19. ESTRUTURAMENTO EM CAMADAS
+
+## Camada de Apresentação
+
+Responsável pela interface do usuário.
+
+Tecnologias:
+
+- React;
+- Next.js;
+- TailwindCSS.
+
+## Camada de Aplicação
+
+Responsável pelas regras de negócio.
+
+Funções:
+
+- Validação;
+- Controle de acesso;
+- Processamento de dados.
+
+## Camada de Dados
+
+Responsável pela comunicação com o banco.
+
+Funções:
+
+- Persistência;
+- Consultas SQL;
+- Relacionamentos.
+
+## Camada de Integração
+
+Responsável pela integração externa.
+
+Funções:
+
+- Web scraping;
+- APIs externas;
+- Sistema de backup.
+
+---
+
+# 20. TECNOLOGIAS UTILIZADAS
+
+| TECNOLOGIA | FINALIDADE |
+|---|---|
+| React | Interface Front-end |
+| Next.js | Framework Front-end |
+| TailwindCSS | Estilização |
+| Node.js | Back-end |
+| PostgreSQL | Banco de dados |
+| Python | Web scraping |
+| GitHub | Versionamento |
+| Vercel | Hospedagem Front-end |
+| Railway | Hospedagem Back-end |
+
+---
+
+# 21. PROTOTIPAGEM
+
+A prototipagem do sistema será realizada utilizando Figma.
+
+## Telas previstas
+
+- Tela Inicial;
+- Tela de Login;
+- Tela de Cadastro;
+- Tela de Consulta de Linhas;
+- Tela de Consulta de Horários;
+- Painel Administrativo;
+- Tela de Logs;
+- Tela de Backup;
+- Tela de Rotas.
+
+---
+
+# 22. DIAGRAMA DE CASOS DE USO
+
+## Casos de uso principais
+
+- Realizar Login;
+- Consultar Linhas;
+- Consultar Horários;
+- Visualizar Rotas;
+- Atualizar Informações;
+- Gerenciar Usuários;
+- Gerenciar Linhas;
+- Gerenciar Horários.
+
+---
+
+# 23. DIAGRAMA DE CLASSES
+
+## Classes principais
+
+- Usuário;
+- Linha;
+- Horário;
+- Itinerário;
+- Ponto;
+- Log;
+- Backup;
+- Notificação.
+
+---
+
+# 24. MVP DO SISTEMA
+
+## Funcionalidades mínimas
+
+- Cadastro de usuários;
+- Login;
+- Consulta de linhas;
+- Consulta de horários;
+- Banco de dados;
+- Sistema de scraping inicial;
+- Painel administrativo básico.
+
+---
+
+# 25. WEB SCRAPING E AUTOMAÇÃO
+
+O sistema utilizará automação para coleta periódica das informações disponibilizadas pela empresa terceirizada.
+
+## Tecnologias previstas
+
+- Python;
+- BeautifulSoup;
+- Selenium;
+- Playwright.
+
+## Fluxo de atualização
+
+```text
+Site da Empresa
+↓
+Robô de Coleta
+↓
+Validação de Dados
+↓
+Banco de Dados
+↓
+Atualização do Sistema
+```
+
+---
+
+# 26. BACKUP E VERSIONAMENTO
+
+O sistema deverá realizar backup automático das informações.
+
+## Funcionalidades
+
+- Backup diário;
+- Histórico de versões;
+- Restauração de dados;
+- Registro de alterações.
+
+## Controle de versão
+
+Será utilizado Git e GitHub para versionamento do código-fonte.
+
+---
+
+# 27. TESTES DO SISTEMA
+
+## Tipos de testes
+
+- Teste funcional;
+- Teste de integração;
+- Teste de usabilidade;
+- Teste de performance;
+- Teste de segurança;
+- Teste responsivo.
+
+---
+
+# 28. DEPLOY E HOSPEDAGEM
+
+## Hospedagem Front-end
+
+- Vercel.
+
+## Hospedagem Back-end
+
+- Railway;
+- Render.
+
+## Banco de Dados
+
+- PostgreSQL em nuvem.
+
+## Recursos adicionais
+
+- SSL;
+- CDN;
+- Variáveis de ambiente;
+- Logs de produção.
+
+---
+
+# 29. MONITORAMENTO E MANUTENÇÃO
+
+Após o deploy, o sistema deverá possuir:
+
+- Monitoramento de disponibilidade;
+- Monitoramento de erros;
+- Logs do sistema;
+- Atualizações contínuas;
+- Correções de bugs;
+- Melhorias evolutivas.
+
+---
+
+# 30. CONSIDERAÇÕES FINAIS
+
+O projeto Linha Certa busca modernizar o acesso às informações do transporte público urbano através de tecnologias web modernas, automação e integração inteligente de dados.
+
+A utilização de arquitetura em camadas, modelagem estruturada e metodologias ágeis permitirá maior escalabilidade, organização e facilidade de manutenção do sistema.
+
+---
+
+# 31. REFERÊNCIAS
+
+- UML;
+- IEEE Std-830;
+- Engenharia de Software;
+- Arquitetura de Software;
+- Desenvolvimento Web Moderno;
+- Sistemas de Geolocalização;
+- APIs REST;
+- PostgreSQL Documentation;
+- React Documentation;
+- Node.js Documentation;
+- Python Documentation.
+
