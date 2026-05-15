@@ -284,43 +284,6 @@ O sistema será dividido em:
 
 # 17. MODELAGEM LÓGICA
 
-## Tabela Usuário
-
-| CAMPO | TIPO |
-|---|---|
-| id | integer |
-| nome | varchar |
-| email | varchar |
-| senha | varchar |
-| tipo_usuario | varchar |
-
-## Tabela Linha
-
-| CAMPO | TIPO |
-|---|---|
-| id | integer |
-| nome | varchar |
-| numero | varchar |
-| descricao | text |
-
-## Tabela Horário
-
-| CAMPO | TIPO |
-|---|---|
-| id | integer |
-| linha_id | integer |
-| horario | time |
-| dia_semana | varchar |
-
-## Tabela Logs
-
-| CAMPO | TIPO |
-|---|---|
-| id | integer |
-| evento | varchar |
-| data_evento | timestamp |
-| usuario_id | integer |
-
 ---
 
 # 18. ARQUITETURA DO SISTEMA
