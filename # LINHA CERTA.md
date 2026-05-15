@@ -1,103 +1,103 @@
 # LINHA CERTA
 
-# DOCUMENTAÇÃO TÉCNICA DO PROJETO
+# PROJETO DE SOFTWARE
 
 ## Stakeholders
 
-| NOME | CARGO | RESPONSABILIDADE |
-|---|---|---|
-| Roberto Guimarães | Gerente do Projeto | Gerenciamento geral do projeto |
-| Thalita Cristina Chave Peronico | Desenvolvedora Front-end | Desenvolvimento da interface do sistema |
-| Ana Clara Massary Funari | Desenvolvedora Front-end | Desenvolvimento da interface e experiência do usuário |
-| Ana Claudia Santos Moura | Desenvolvedora Banco de Dados | Modelagem e estruturação do banco de dados |
-| Leticia Silva Almeida | Desenvolvedora Back-end | Desenvolvimento da API, regras de negócio e integrações |
-| Isabelly Lopes Bispo | Desenvolvedora Back-end | Desenvolvimento da API e autenticação |
+| NOME                            | CARGO                         | RESPONSABILIDADE                                         |
+| ------------------------------- | ----------------------------- | -------------------------------------------------------- |
+| Roberto Guimarães               | Gerente do Projeto            | Orientação e acompanhamento do projeto                   |
+| Thalita Cristina Chave Peronico | Desenvolvedora Front-end      | Desenvolvimento das telas e interface                    |
+| Ana Clara Massary Funari        | Desenvolvedora Front-end      | Desenvolvimento visual e prototipagem                    |
+| Ana Claudia Santos Moura        | Desenvolvedora Banco de Dados | Criação e organização do banco de dados MySQL            |
+| Leticia Silva Almeida           | Desenvolvedora Back-end       | Desenvolvimento da parte lógica do sistema               |
+| Isabelly Lopes Bispo            | Desenvolvedora Back-end       | Desenvolvimento da conexão com o banco e funcionalidades |
 
 ---
 
 # SUMÁRIO
 
-1. RESUMO DO PROJETO
-2. INTRODUÇÃO
-3. PROPÓSITO DO DOCUMENTO
-4. DESCRIÇÃO GERAL
-5. OBJETIVOS DO SISTEMA
-6. JUSTIFICATIVA
-7. USUÁRIOS DO SISTEMA
-8. ABRANGÊNCIA E SISTEMAS SIMILARES
-9. SUPOSIÇÕES E DEPENDÊNCIAS
-10. METODOLOGIA DE DESENVOLVIMENTO
-11. LEVANTAMENTO DE REQUISITOS
-12. REQUISITOS FUNCIONAIS
-13. REQUISITOS NÃO FUNCIONAIS
-14. REGRAS DE NEGÓCIO
-15. MODELAGEM DO SISTEMA
-16. MODELAGEM CONCEITUAL
-17. MODELAGEM LÓGICA
-18. ARQUITETURA DO SISTEMA
-19. ESTRUTURAMENTO EM CAMADAS
-20. TECNOLOGIAS UTILIZADAS
-21. PROTOTIPAGEM
-22. DIAGRAMA DE CASOS DE USO
-23. DIAGRAMA DE CLASSES
-24. MVP DO SISTEMA
-25. WEB SCRAPING E AUTOMAÇÃO
-26. BACKUP E VERSIONAMENTO
-27. TESTES DO SISTEMA
-28. DEPLOY E HOSPEDAGEM
-29. MONITORAMENTO E MANUTENÇÃO
-30. CONSIDERAÇÕES FINAIS
-31. REFERÊNCIAS
+1. Resumo do Projeto
+2. Introdução
+3. Propósito do Documento
+4. Descrição Geral
+5. Objetivos do Sistema
+6. Justificativa
+7. Usuários do Sistema
+8. Abrangência e Sistemas Similares
+9. Suposições e Dependências
+10. Metodologia de Desenvolvimento
+11. Levantamento de Requisitos
+12. Requisitos Funcionais
+13. Requisitos Não Funcionais
+14. Regras de Negócio
+15. Modelagem do Banco de Dados
+16. Modelo Conceitual
+17. Modelo Lógico
+18. Arquitetura Simplificada do Sistema
+19. Estrutura em Camadas
+20. Tecnologias Utilizadas
+21. Prototipagem
+22. MVP do Sistema
+23. Coleta Automática de Dados
+24. Backup e Histórico
+25. Testes do Sistema
+26. Publicação do Sistema
+27. Manutenção
+28. Considerações Finais
+29. Referências
 
 ---
 
 # 1. RESUMO DO PROJETO
 
-| ITEM | DESCRIÇÃO |
-|---|---|
-| NOME DO PROJETO | Linha Certa |
-| OBJETIVO PRINCIPAL | Desenvolver uma plataforma inteligente de transporte público para consulta de rotas, horários, linhas e pontos de ônibus urbanos. |
-| TIPO DE SISTEMA | Sistema Web Responsivo |
-| PÚBLICO-ALVO | Estudantes, usuários do transporte público e administradores urbanos |
-| PRINCIPAIS FUNCIONALIDADES | Consulta de horários, rotas, localização de pontos, atualização automática e painel administrativo |
-| TECNOLOGIAS PRINCIPAIS | React, Next.js, Node.js, PostgreSQL e Python |
-| DATA PREVISTA DE INÍCIO | 14/05/2026 |
-| DATA PREVISTA DE CONCLUSÃO | 10/12/2026 |
+| ITEM               | DESCRIÇÃO                                                                                              |
+| ------------------ | ------------------------------------------------------------------------------------------------------ |
+| Nome do Projeto    | Linha Certa                                                                                            |
+| Tipo de Sistema    | Sistema Web                                                                                            |
+| Objetivo Principal | Auxiliar estudantes e usuários do transporte público na consulta de linhas, horários e rotas de ônibus |
+| Público-alvo       | Estudantes, usuários do transporte público e administradores do sistema                                |
+| Banco de Dados     | MySQL                                                                                                  |
+| Início Previsto    | 14/05/2026                                                                                             |
+| Término Previsto   | 10/12/2026                                                                                             |
+
+O Linha Certa é um sistema desenvolvido para facilitar o acesso às informações do transporte público, como horários, linhas, pontos de ônibus e rotas. O projeto busca tornar essas informações mais organizadas, acessíveis e atualizadas.
 
 ---
 
 # 2. INTRODUÇÃO
 
-O projeto Linha Certa foi idealizado com o objetivo de auxiliar usuários do transporte público urbano, especialmente estudantes, oferecendo uma plataforma moderna, intuitiva e acessível para consulta de horários, rotas, linhas e localização de ônibus.
+O transporte público é utilizado diariamente por estudantes e trabalhadores. Porém, muitas vezes as informações sobre horários, linhas e trajetos não são claras, estão desatualizadas ou são difíceis de encontrar.
 
-O sistema busca solucionar problemas encontrados em sistemas terceirizados atuais, como informações desatualizadas, baixa usabilidade e ausência de mecanismos automatizados de atualização.
+Pensando nisso, o projeto Linha Certa tem como objetivo criar um sistema simples e funcional, onde o usuário possa consultar informações do transporte público de forma rápida e prática.
+
+O sistema também poderá utilizar informações já existentes no site da empresa responsável pelo transporte, com o objetivo de manter os dados atualizados e organizados em um banco de dados próprio.
 
 ---
 
 # 3. PROPÓSITO DO DOCUMENTO
 
-Este documento possui como finalidade apresentar toda a especificação técnica do projeto Linha Certa, incluindo levantamento de requisitos, arquitetura do sistema, modelagem de banco de dados, prototipagem, definição das tecnologias utilizadas e metodologias adotadas durante o desenvolvimento.
+Este documento tem como objetivo apresentar a organização do projeto Linha Certa, explicando suas funcionalidades, requisitos, banco de dados, tecnologias utilizadas e etapas de desenvolvimento.
 
-O documento servirá como referência para as etapas de análise, desenvolvimento, testes, implantação e manutenção do sistema.
+Ele servirá como guia para a equipe durante o desenvolvimento do sistema, ajudando na organização das tarefas e na definição do que deve ser feito.
 
 ---
 
 # 4. DESCRIÇÃO GERAL
 
-O sistema Linha Certa será uma aplicação web responsiva desenvolvida para fornecer informações atualizadas sobre o transporte público urbano.
+O Linha Certa será um sistema web que permitirá ao usuário consultar informações relacionadas ao transporte público.
 
-O sistema contará com:
+O sistema poderá conter:
 
-- Consulta de linhas;
-- Consulta de horários;
-- Visualização de itinerários;
-- Localização de pontos próximos;
-- Painel administrativo;
-- Sistema de atualização automática;
-- Sistema de backup;
-- Monitoramento de alterações;
-- Integração com mapas;
-- Armazenamento histórico das alterações.
+* Consulta de linhas de ônibus;
+* Consulta de horários;
+* Visualização de rotas;
+* Localização de pontos de ônibus;
+* Painel administrativo;
+* Cadastro e edição de informações;
+* Backup dos dados;
+* Histórico de alterações;
+* Atualização das informações com base no site da empresa de transporte.
 
 ---
 
@@ -105,447 +105,514 @@ O sistema contará com:
 
 ## Objetivo Geral
 
-Desenvolver um sistema inteligente e automatizado de gerenciamento e consulta de informações do transporte público urbano.
+Desenvolver um sistema web para consulta e organização de informações do transporte público urbano.
 
 ## Objetivos Específicos
 
-- Melhorar a acessibilidade às informações de transporte;
-- Reduzir inconsistências nos horários;
-- Automatizar atualizações do sistema;
-- Centralizar informações do transporte público;
-- Oferecer maior usabilidade e acessibilidade;
-- Garantir backup e histórico das informações;
-- Disponibilizar painel administrativo para gerenciamento.
+* Facilitar a consulta de horários de ônibus;
+* Permitir a visualização de linhas e rotas;
+* Organizar os dados em um banco MySQL;
+* Criar uma interface simples para os usuários;
+* Criar um painel administrativo para gerenciar as informações;
+* Manter um histórico de alterações;
+* Realizar backup das informações cadastradas;
+* Possibilitar a atualização dos dados com base em informações externas.
 
 ---
 
 # 6. JUSTIFICATIVA
 
-Atualmente, muitos sistemas de transporte público apresentam problemas relacionados à desatualização das informações, interfaces pouco intuitivas e dificuldade de acesso por parte dos usuários.
+O projeto se justifica pela necessidade de melhorar o acesso às informações do transporte público. Muitos usuários dependem dessas informações para chegar à escola, ao trabalho ou a outros compromissos.
 
-O projeto Linha Certa surge como uma alternativa tecnológica moderna, utilizando automação, integração de dados e arquitetura escalável para melhorar a experiência dos usuários do transporte público.
+Com o Linha Certa, essas informações ficarão mais organizadas, acessíveis e fáceis de consultar.
+
+Além disso, o projeto contribui para o aprendizado da equipe, pois envolve conhecimentos de desenvolvimento web, banco de dados MySQL, levantamento de requisitos, prototipagem, programação e testes.
 
 ---
 
 # 7. USUÁRIOS DO SISTEMA
 
-| USUÁRIO | DESCRIÇÃO |
-|---|---|
-| Usuário Padrão | Consulta linhas, horários e itinerários |
-| Estudante | Utiliza o sistema para planejamento diário de transporte |
-| Administrador | Gerencia linhas, horários e valida informações |
-| Colaborador | Auxilia na atualização colaborativa dos dados |
+| USUÁRIO        | DESCRIÇÃO                                                                                   |
+| -------------- | ------------------------------------------------------------------------------------------- |
+| Usuário Padrão | Pessoa que acessa o sistema para consultar linhas, horários e rotas                         |
+| Estudante      | Usuário que utiliza o transporte público para ir à escola, faculdade ou curso               |
+| Administrador  | Pessoa responsável por cadastrar, editar e excluir informações no sistema                   |
+| Colaborador    | Pessoa que pode auxiliar na atualização das informações, caso essa função seja implementada |
 
 ---
 
 # 8. ABRANGÊNCIA E SISTEMAS SIMILARES
 
-O sistema possui características semelhantes a plataformas de mobilidade urbana, porém com foco específico no transporte público local e estudantil.
+O Linha Certa possui características semelhantes a aplicativos de mobilidade urbana, porém com foco no transporte público local.
 
-Diferenciais:
+Diferenciais do sistema:
 
-- Interface simplificada;
-- Atualização automatizada;
-- Sistema colaborativo;
-- Melhor visualização de rotas;
-- Histórico de alterações;
-- Backup automatizado;
-- Maior acessibilidade.
+* Interface mais simples;
+* Foco na realidade da cidade;
+* Informações organizadas em um banco próprio;
+* Possibilidade de atualização automática;
+* Painel administrativo;
+* Histórico e backup dos dados.
 
 ---
 
 # 9. SUPOSIÇÕES E DEPENDÊNCIAS
 
-- O sistema dependerá de conexão com a internet;
-- O sistema utilizará APIs de mapas;
-- Os usuários deverão permitir geolocalização;
-- O sistema dependerá da disponibilidade do site da empresa terceirizada;
-- Algumas funcionalidades dependerão de APIs externas.
+* O sistema dependerá de acesso à internet;
+* O banco de dados utilizado será MySQL;
+* O sistema poderá depender do site da empresa de transporte para obter informações;
+* O usuário precisará acessar o sistema por navegador ou dispositivo móvel;
+* O painel administrativo será acessado apenas por usuários autorizados;
+* Algumas funcionalidades poderão depender de APIs de mapas ou localização.
 
 ---
 
 # 10. METODOLOGIA DE DESENVOLVIMENTO
 
-O projeto será desenvolvido utilizando metodologia ágil.
+O projeto será desenvolvido de forma organizada, em etapas.
 
-## Metodologia Adotada
+A equipe poderá utilizar uma metodologia ágil simples, dividindo o projeto em pequenas entregas.
 
-- Scrum;
-- Desenvolvimento incremental;
-- Entregas contínuas;
-- Versionamento utilizando Git;
-- Controle de tarefas por Sprint.
-
-## Etapas do Desenvolvimento
+## Etapas principais
 
 1. Levantamento de requisitos;
-2. Prototipagem;
-3. Modelagem do banco de dados;
-4. Desenvolvimento do Front-end;
-5. Desenvolvimento do Back-end;
-6. Implementação do sistema de scraping;
-7. Testes;
-8. Deploy;
-9. Monitoramento.
+2. Prototipagem das telas;
+3. Criação do banco de dados;
+4. Desenvolvimento do front-end;
+5. Desenvolvimento do back-end;
+6. Conexão com o banco MySQL;
+7. Implementação das funcionalidades principais;
+8. Testes;
+9. Correções;
+10. Publicação do sistema.
 
 ---
 
 # 11. LEVANTAMENTO DE REQUISITOS
 
-O levantamento de requisitos foi realizado visando identificar as funcionalidades essenciais do sistema e suas restrições técnicas.
+O levantamento de requisitos é a etapa em que a equipe define tudo que o sistema precisa ter.
 
-Os requisitos foram classificados em:
+Nessa etapa, são levantadas as funcionalidades, os usuários, as regras do sistema e as necessidades do projeto.
 
-- Requisitos Funcionais;
-- Requisitos Não Funcionais;
-- Regras de Negócio;
-- Requisitos Técnicos.
+## Perguntas importantes
+
+* Quem irá usar o sistema?
+* Quais informações o sistema deve mostrar?
+* Quem poderá cadastrar e alterar dados?
+* O sistema terá login?
+* Quais dados precisam ser salvos no banco?
+* O sistema precisará buscar informações de outro site?
 
 ---
 
 # 12. REQUISITOS FUNCIONAIS
 
-| ID | REQUISITO | DESCRIÇÃO |
-|---|---|---|
-| RF-001 | Cadastro de Usuário | Permitir cadastro de novos usuários |
-| RF-002 | Login | Permitir autenticação no sistema |
-| RF-003 | Consulta de Linhas | Exibir linhas disponíveis |
-| RF-004 | Consulta de Horários | Exibir horários atualizados |
-| RF-005 | Visualização de Rotas | Mostrar itinerários completos |
-| RF-006 | Localização de Pontos | Mostrar pontos próximos |
-| RF-007 | Favoritos | Permitir salvar locais favoritos |
-| RF-008 | Atualização Automática | Atualizar dados automaticamente |
-| RF-009 | Painel Administrativo | Gerenciar informações do sistema |
-| RF-010 | Gerenciamento de Linhas | Cadastro e edição de linhas |
-| RF-011 | Gerenciamento de Horários | Cadastro e edição de horários |
-| RF-012 | Backup Automático | Gerar backups periódicos |
-| RF-013 | Histórico de Alterações | Registrar alterações realizadas |
-| RF-014 | Sistema de Logs | Armazenar logs do sistema |
-| RF-015 | Notificações | Informar alterações importantes |
+Requisitos funcionais são as funções que o sistema deve realizar.
+
+| ID     | REQUISITO            | DESCRIÇÃO                                                      |
+| ------ | -------------------- | -------------------------------------------------------------- |
+| RF-001 | Cadastrar Usuário    | Permitir que usuários sejam cadastrados no sistema             |
+| RF-002 | Realizar Login       | Permitir que usuários acessem o sistema com e-mail e senha     |
+| RF-003 | Consultar Linhas     | Permitir a visualização das linhas de ônibus cadastradas       |
+| RF-004 | Consultar Horários   | Permitir que o usuário veja os horários das linhas             |
+| RF-005 | Consultar Rotas      | Permitir visualizar o trajeto das linhas                       |
+| RF-006 | Localizar Pontos     | Permitir visualizar pontos de ônibus cadastrados               |
+| RF-007 | Gerenciar Linhas     | Permitir que o administrador cadastre, edite e exclua linhas   |
+| RF-008 | Gerenciar Horários   | Permitir que o administrador cadastre, edite e exclua horários |
+| RF-009 | Gerenciar Pontos     | Permitir que o administrador cadastre pontos de ônibus         |
+| RF-010 | Registrar Alterações | Salvar histórico de alterações feitas no sistema               |
+| RF-011 | Fazer Backup         | Permitir guardar cópias dos dados do sistema                   |
+| RF-012 | Atualizar Dados      | Permitir atualização manual ou automática das informações      |
 
 ---
 
 # 13. REQUISITOS NÃO FUNCIONAIS
 
-| ID | REQUISITO | DESCRIÇÃO |
-|---|---|---|
-| RNF-001 | Usabilidade | Interface simples e intuitiva |
-| RNF-002 | Performance | Resposta inferior a 5 segundos |
-| RNF-003 | Compatibilidade | Compatível com Web e Mobile |
-| RNF-004 | Segurança | Dados protegidos por autenticação |
-| RNF-005 | Disponibilidade | Disponibilidade mínima de 95% |
-| RNF-006 | Escalabilidade | Suportar crescimento gradual |
-| RNF-007 | Responsividade | Adaptável a múltiplos dispositivos |
-| RNF-008 | Manutenibilidade | Estrutura organizada para manutenção |
-| RNF-009 | Confiabilidade | Garantia de integridade dos dados |
+Requisitos não funcionais são características de qualidade do sistema.
+
+| ID      | REQUISITO       | DESCRIÇÃO                                                   |
+| ------- | --------------- | ----------------------------------------------------------- |
+| RNF-001 | Usabilidade     | O sistema deve ser fácil de usar                            |
+| RNF-002 | Responsividade  | O sistema deve funcionar em computador e celular            |
+| RNF-003 | Segurança       | O sistema deve proteger dados de usuários e administradores |
+| RNF-004 | Desempenho      | As consultas devem carregar em poucos segundos              |
+| RNF-005 | Disponibilidade | O sistema deve estar disponível sempre que possível         |
+| RNF-006 | Organização     | O código e o banco devem ser bem organizados                |
+| RNF-007 | Manutenção      | O sistema deve permitir correções e melhorias futuras       |
 
 ---
 
 # 14. REGRAS DE NEGÓCIO
 
-| ID | REGRA |
-|---|---|
-| RN-001 | Apenas administradores poderão alterar linhas e horários oficialmente |
-| RN-002 | Atualizações automáticas devem ser registradas em logs |
-| RN-003 | O sistema deverá manter histórico de alterações |
-| RN-004 | Backups deverão ser realizados automaticamente |
-| RN-005 | Usuários comuns não poderão excluir informações oficiais |
+Regras de negócio são condições que o sistema deve seguir.
+
+| ID     | REGRA                                                                                         |
+| ------ | --------------------------------------------------------------------------------------------- |
+| RN-001 | Apenas administradores podem cadastrar, editar ou excluir linhas                              |
+| RN-002 | Apenas administradores podem alterar horários oficiais                                        |
+| RN-003 | Toda alteração importante deve ser registrada no histórico                                    |
+| RN-004 | O sistema deve manter backup dos dados                                                        |
+| RN-005 | Usuários comuns podem apenas consultar informações                                            |
+| RN-006 | Informações coletadas de outro site devem ser conferidas antes de substituir dados existentes |
 
 ---
 
-# 15. MODELAGEM DO SISTEMA
+# 15. MODELAGEM DO BANCO DE DADOS
 
-A modelagem do sistema será baseada em arquitetura web moderna utilizando separação em camadas.
+A modelagem do banco de dados define como as informações serão armazenadas.
 
-O sistema será dividido em:
+Como a equipe está aprendendo MySQL, o banco escolhido será o MySQL, utilizando SQL direto.
 
-- Front-end;
-- Back-end;
-- Banco de dados;
-- Serviço de automação;
-- Serviços de integração.
+Neste projeto, não será necessário utilizar ORM. O sistema poderá se conectar diretamente ao banco usando comandos SQL como:
 
----
-
-# 16. MODELAGEM CONCEITUAL
-
-## Principais Entidades
-
-- Usuário;
-- Linha;
-- Horário;
-- Itinerário;
-- Ponto de Ônibus;
-- Backup;
-- Log;
-- Notificação.
+* SELECT;
+* INSERT;
+* UPDATE;
+* DELETE.
 
 ---
 
-# 17. MODELAGEM LÓGICA
+# 16. MODELO CONCEITUAL
+
+O modelo conceitual mostra as principais entidades do sistema.
+
+## Entidades principais
+
+* Usuário;
+* Linha;
+* Horário;
+* Rota;
+* Ponto de Ônibus;
+* Administrador;
+* Log de Alteração;
+* Backup.
+
+## Relacionamentos principais
+
+* Uma linha pode ter vários horários;
+* Uma linha pode ter vários pontos;
+* Um usuário pode consultar várias linhas;
+* Um administrador pode cadastrar várias informações;
+* Uma alteração gera um registro no histórico.
 
 ---
 
-# 18. ARQUITETURA DO SISTEMA
+# 17. MODELO LÓGICO
 
-## Arquitetura Geral
+O modelo lógico representa as tabelas que serão criadas no MySQL.
+
+## Tabela: usuarios
+
+| CAMPO        | TIPO         | DESCRIÇÃO                               |
+| ------------ | ------------ | --------------------------------------- |
+| id_usuario   | INT          | Identificador do usuário                |
+| nome         | VARCHAR(100) | Nome do usuário                         |
+| email        | VARCHAR(100) | E-mail do usuário                       |
+| senha        | VARCHAR(255) | Senha do usuário                        |
+| tipo_usuario | VARCHAR(30)  | Tipo do usuário: comum ou administrador |
+
+## Tabela: linhas
+
+| CAMPO        | TIPO         | DESCRIÇÃO              |
+| ------------ | ------------ | ---------------------- |
+| id_linha     | INT          | Identificador da linha |
+| nome_linha   | VARCHAR(100) | Nome da linha          |
+| numero_linha | VARCHAR(20)  | Número da linha        |
+| descricao    | TEXT         | Descrição da linha     |
+
+## Tabela: horarios
+
+| CAMPO      | TIPO        | DESCRIÇÃO                  |
+| ---------- | ----------- | -------------------------- |
+| id_horario | INT         | Identificador do horário   |
+| id_linha   | INT         | Chave estrangeira da linha |
+| horario    | TIME        | Horário do ônibus          |
+| dia_semana | VARCHAR(30) | Dia da semana              |
+
+## Tabela: pontos
+
+| CAMPO      | TIPO         | DESCRIÇÃO               |
+| ---------- | ------------ | ----------------------- |
+| id_ponto   | INT          | Identificador do ponto  |
+| nome_ponto | VARCHAR(100) | Nome do ponto de ônibus |
+| endereco   | VARCHAR(150) | Endereço do ponto       |
+| referencia | VARCHAR(150) | Referência do local     |
+
+## Tabela: logs
+
+| CAMPO               | TIPO         | DESCRIÇÃO                     |
+| ------------------- | ------------ | ----------------------------- |
+| id_log              | INT          | Identificador do log          |
+| acao                | VARCHAR(100) | Ação realizada                |
+| data_acao           | DATETIME     | Data da ação                  |
+| usuario_responsavel | VARCHAR(100) | Usuário responsável pela ação |
+
+## Tabela: backups
+
+| CAMPO       | TIPO     | DESCRIÇÃO                     |
+| ----------- | -------- | ----------------------------- |
+| id_backup   | INT      | Identificador do backup       |
+| data_backup | DATETIME | Data do backup                |
+| descricao   | TEXT     | Descrição do backup realizado |
+
+---
+
+# 18. ARQUITETURA SIMPLIFICADA DO SISTEMA
+
+A arquitetura do sistema será simples e adequada ao nível de aprendizado da equipe.
 
 ```text
-Frontend
+Usuário
 ↓
-API REST
+Tela do Sistema
 ↓
-Camada de Serviços
+Back-end
 ↓
-Banco de Dados
-↓
-Serviço de Scraping
+Banco de Dados MySQL
 ```
 
-## Arquitetura Utilizada
-
-- Arquitetura em Camadas;
-- Arquitetura Cliente-Servidor;
-- API REST;
-- Estrutura Modular.
-
----
-
-# 19. ESTRUTURAMENTO EM CAMADAS
-
-## Camada de Apresentação
-
-Responsável pela interface do usuário.
-
-Tecnologias:
-
-- React;
-- Next.js;
-- TailwindCSS.
-
-## Camada de Aplicação
-
-Responsável pelas regras de negócio.
-
-Funções:
-
-- Validação;
-- Controle de acesso;
-- Processamento de dados.
-
-## Camada de Dados
-
-Responsável pela comunicação com o banco.
-
-Funções:
-
-- Persistência;
-- Consultas SQL;
-- Relacionamentos.
-
-## Camada de Integração
-
-Responsável pela integração externa.
-
-Funções:
-
-- Web scraping;
-- APIs externas;
-- Sistema de backup.
-
----
-
-# 20. TECNOLOGIAS UTILIZADAS
-
-| TECNOLOGIA | FINALIDADE |
-|---|---|
-| React | Interface Front-end |
-| Next.js | Framework Front-end |
-| TailwindCSS | Estilização |
-| Node.js | Back-end |
-| PostgreSQL | Banco de dados |
-| Python | Web scraping |
-| GitHub | Versionamento |
-| Vercel | Hospedagem Front-end |
-| Railway | Hospedagem Back-end |
-
----
-
-# 21. PROTOTIPAGEM
-
-A prototipagem do sistema será realizada utilizando Figma.
-
-## Telas previstas
-
-- Tela Inicial;
-- Tela de Login;
-- Tela de Cadastro;
-- Tela de Consulta de Linhas;
-- Tela de Consulta de Horários;
-- Painel Administrativo;
-- Tela de Logs;
-- Tela de Backup;
-- Tela de Rotas.
-
----
-
-# 22. DIAGRAMA DE CASOS DE USO
-
-## Casos de uso principais
-
-- Realizar Login;
-- Consultar Linhas;
-- Consultar Horários;
-- Visualizar Rotas;
-- Atualizar Informações;
-- Gerenciar Usuários;
-- Gerenciar Linhas;
-- Gerenciar Horários.
-
----
-
-# 23. DIAGRAMA DE CLASSES
-
-## Classes principais
-
-- Usuário;
-- Linha;
-- Horário;
-- Itinerário;
-- Ponto;
-- Log;
-- Backup;
-- Notificação.
-
----
-
-# 24. MVP DO SISTEMA
-
-## Funcionalidades mínimas
-
-- Cadastro de usuários;
-- Login;
-- Consulta de linhas;
-- Consulta de horários;
-- Banco de dados;
-- Sistema de scraping inicial;
-- Painel administrativo básico.
-
----
-
-# 25. WEB SCRAPING E AUTOMAÇÃO
-
-O sistema utilizará automação para coleta periódica das informações disponibilizadas pela empresa terceirizada.
-
-## Tecnologias previstas
-
-- Python;
-- BeautifulSoup;
-- Selenium;
-- Playwright.
-
-## Fluxo de atualização
+Também poderá existir um robô separado para buscar informações no site da empresa:
 
 ```text
 Site da Empresa
 ↓
 Robô de Coleta
 ↓
-Validação de Dados
+Banco de Dados MySQL
 ↓
-Banco de Dados
-↓
-Atualização do Sistema
+Sistema Linha Certa
 ```
 
 ---
 
-# 26. BACKUP E VERSIONAMENTO
+# 19. ESTRUTURA EM CAMADAS
 
-O sistema deverá realizar backup automático das informações.
+Mesmo sendo um sistema simples, ele pode ser organizado em camadas.
 
-## Funcionalidades
+## Camada de Interface
 
-- Backup diário;
-- Histórico de versões;
-- Restauração de dados;
-- Registro de alterações.
+É a parte visual do sistema, onde o usuário clica, consulta informações e navega pelas telas.
 
-## Controle de versão
+Exemplos:
 
-Será utilizado Git e GitHub para versionamento do código-fonte.
+* Página inicial;
+* Tela de horários;
+* Tela de linhas;
+* Tela de login;
+* Painel administrativo.
 
----
+## Camada de Lógica
 
-# 27. TESTES DO SISTEMA
+É a parte que processa as informações.
 
-## Tipos de testes
+Exemplos:
 
-- Teste funcional;
-- Teste de integração;
-- Teste de usabilidade;
-- Teste de performance;
-- Teste de segurança;
-- Teste responsivo.
+* Verificar login;
+* Buscar linhas no banco;
+* Cadastrar horário;
+* Atualizar informações.
 
----
+## Camada de Banco de Dados
 
-# 28. DEPLOY E HOSPEDAGEM
+É onde as informações ficam armazenadas.
 
-## Hospedagem Front-end
+Exemplo:
 
-- Vercel.
+* Usuários;
+* Linhas;
+* Horários;
+* Pontos;
+* Logs.
 
-## Hospedagem Back-end
+## Camada de Coleta de Dados
 
-- Railway;
-- Render.
+É a parte responsável por buscar informações em outro site, caso seja necessário.
 
-## Banco de Dados
+Exemplo:
 
-- PostgreSQL em nuvem.
-
-## Recursos adicionais
-
-- SSL;
-- CDN;
-- Variáveis de ambiente;
-- Logs de produção.
+* Acessar o site da empresa;
+* Ler os horários disponíveis;
+* Comparar com os dados salvos;
+* Atualizar o banco.
 
 ---
 
-# 29. MONITORAMENTO E MANUTENÇÃO
+# 20. TECNOLOGIAS UTILIZADAS
 
-Após o deploy, o sistema deverá possuir:
+| TECNOLOGIA | FINALIDADE                                |
+| ---------- | ----------------------------------------- |
+| HTML       | Estrutura das páginas                     |
+| CSS        | Estilização das páginas                   |
+| JavaScript | Interatividade do sistema                 |
+| Node.js    | Desenvolvimento do back-end               |
+| Express    | Criação das rotas do back-end             |
+| MySQL      | Banco de dados                            |
+| SQL        | Consultas ao banco de dados               |
+| Python     | Coleta automática de dados, se necessário |
+| GitHub     | Versionamento do projeto                  |
+| Figma      | Prototipagem das telas                    |
 
-- Monitoramento de disponibilidade;
-- Monitoramento de erros;
-- Logs do sistema;
-- Atualizações contínuas;
-- Correções de bugs;
-- Melhorias evolutivas.
+## Observação sobre ORM
+
+ORM é uma ferramenta que facilita a comunicação entre o sistema e o banco de dados. Porém, como a equipe ainda está aprendendo MySQL, o projeto será desenvolvido inicialmente com SQL direto.
+
+Dessa forma, a equipe conseguirá entender melhor como o banco funciona, praticando comandos como SELECT, INSERT, UPDATE e DELETE.
 
 ---
 
-# 30. CONSIDERAÇÕES FINAIS
+# 21. PROTOTIPAGEM
 
-O projeto Linha Certa busca modernizar o acesso às informações do transporte público urbano através de tecnologias web modernas, automação e integração inteligente de dados.
+A prototipagem será feita antes do desenvolvimento das telas.
 
-A utilização de arquitetura em camadas, modelagem estruturada e metodologias ágeis permitirá maior escalabilidade, organização e facilidade de manutenção do sistema.
+O protótipo ajuda a equipe a visualizar como o sistema ficará e evita retrabalho durante a programação.
+
+## Telas previstas
+
+* Tela inicial;
+* Tela de login;
+* Tela de cadastro;
+* Tela de consulta de linhas;
+* Tela de consulta de horários;
+* Tela de rotas;
+* Tela de pontos de ônibus;
+* Painel administrativo.
 
 ---
 
-# 31. REFERÊNCIAS
+# 22. MVP DO SISTEMA
 
-- UML;
-- IEEE Std-830;
-- Engenharia de Software;
-- Arquitetura de Software;
-- Desenvolvimento Web Moderno;
-- Sistemas de Geolocalização;
-- APIs REST;
-- PostgreSQL Documentation;
-- React Documentation;
-- Node.js Documentation;
-- Python Documentation.
+MVP significa Produto Mínimo Viável.
 
+É a primeira versão funcional do sistema, contendo apenas o que é mais importante.
+
+## MVP do Linha Certa
+
+* Tela inicial;
+* Consulta de linhas;
+* Consulta de horários;
+* Cadastro de linhas pelo administrador;
+* Cadastro de horários pelo administrador;
+* Banco de dados MySQL funcionando;
+* Login de administrador.
+
+Depois que o MVP estiver funcionando, novas funções poderão ser adicionadas.
+
+---
+
+# 23. COLETA AUTOMÁTICA DE DADOS
+
+O sistema poderá ter uma função para buscar informações no site da empresa de transporte.
+
+Essa função pode ser feita com Python.
+
+## Funcionamento simples
+
+1. O robô acessa o site da empresa;
+2. O robô lê as informações de linhas e horários;
+3. O sistema compara com os dados já salvos;
+4. Se houver mudança, o banco de dados é atualizado;
+5. A alteração fica registrada no histórico.
+
+## Fluxo
+
+```text
+Site da Empresa
+↓
+Python
+↓
+MySQL
+↓
+Sistema Linha Certa
+```
+
+---
+
+# 24. BACKUP E HISTÓRICO
+
+O backup serve para guardar uma cópia dos dados do sistema.
+
+O histórico serve para registrar as alterações feitas.
+
+## Exemplo
+
+Se um horário for alterado, o sistema pode salvar:
+
+* Horário antigo;
+* Horário novo;
+* Data da alteração;
+* Usuário responsável.
+
+Isso ajuda a manter maior controle e segurança sobre os dados.
+
+---
+
+# 25. TESTES DO SISTEMA
+
+Antes da entrega final, o sistema deverá ser testado.
+
+## Testes previstos
+
+* Testar se o login funciona;
+* Testar se as linhas aparecem corretamente;
+* Testar se os horários são cadastrados corretamente;
+* Testar se o sistema funciona no celular;
+* Testar se os dados estão sendo salvos no MySQL;
+* Testar se o administrador consegue editar informações;
+* Testar se usuários comuns não conseguem acessar funções administrativas.
+
+---
+
+# 26. PUBLICAÇÃO DO SISTEMA
+
+Após o desenvolvimento e os testes, o sistema poderá ser publicado para acesso online.
+
+## Opções de publicação
+
+* Front-end em hospedagem web;
+* Back-end em servidor;
+* Banco MySQL em servidor ou serviço online.
+
+Caso o projeto seja apenas acadêmico, ele também pode ser apresentado localmente usando o computador da equipe.
+
+---
+
+# 27. MANUTENÇÃO
+
+Após a entrega, o sistema poderá receber melhorias e correções.
+
+## Possíveis melhorias futuras
+
+* Mapa interativo;
+* Notificações de alterações;
+* Aplicativo mobile;
+* Localização em tempo real;
+* Melhorias no painel administrativo;
+* Atualização automática mais completa;
+* Relatórios de uso.
+
+---
+
+# 28. CONSIDERAÇÕES FINAIS
+
+O projeto Linha Certa tem como objetivo desenvolver um sistema simples, funcional e útil para consulta de informações do transporte público.
+
+A escolha do MySQL é adequada ao projeto, pois é uma tecnologia estudada pela equipe e permite armazenar os dados de forma organizada.
+
+O desenvolvimento sem ORM torna o projeto mais simples e facilita o aprendizado dos comandos SQL e da lógica de banco de dados.
+
+Com uma boa organização, prototipagem, levantamento de requisitos e testes, o sistema poderá atender às necessidades dos usuários e servir como um projeto acadêmico completo.
+
+---
+
+# 29. REFERÊNCIAS
+
+* Conceitos de Engenharia de Software;
+* Levantamento de Requisitos;
+* Modelagem de Banco de Dados;
+* MySQL;
+* SQL;
+* Desenvolvimento Web;
+* HTML, CSS e JavaScript;
+* Node.js;
+* Prototipagem com Figma;
+* UML.
